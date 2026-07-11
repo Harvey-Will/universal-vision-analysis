@@ -1,0 +1,59 @@
+{
+  "providers": {
+    "mimo": {
+      "type": "openai",
+      "base_url": "https://api.xiaomimimo.com/v1/chat/completions",
+      "api_key": "sk-your-mimo-key",
+      "model": "mimo-v2.5"
+    },
+    "step-flash": {
+      "type": "openai",
+      "base_url": "https://api.stepfun.com/v1/chat/completions",
+      "api_key": "step-your-key",
+      "model": "step-3.7-flash"
+    },
+    "siliconflow": {
+      "type": "openai",
+      "base_url": "https://api.siliconflow.cn/v1/chat/completions",
+      "api_key": "sk-your-siliconflow-key",
+      "model": "your-chosen-model"
+    },
+    "openrouter": {
+      "type": "openai",
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key": "sk-or-your-openrouter-key",
+      "model": "your-chosen-model"
+    },
+    "gemini": {
+      "type": "openai",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "api_key": "your-gemini-key",
+      "model": "your-chosen-model"
+    },
+    "openai": {
+      "type": "openai",
+      "base_url": "https://api.openai.com/v1/chat/completions",
+      "api_key": "sk-your-openai-key",
+      "model": "your-chosen-model"
+    },
+    "claude": {
+      "type": "anthropic",
+      "base_url": "https://api.anthropic.com",
+      "api_key": "sk-ant-your-claude-key",
+      "model": "your-chosen-model"
+    },
+    "local-ollama": {
+      "type": "openai",
+      "base_url": "http://localhost:11434/v1/chat/completions",
+      "api_key": "",
+      "model": "llava:13b"
+    },
+    "local-lmstudio": {
+      "type": "openai",
+      "base_url": "http://localhost:1234/v1/chat/completions",
+      "api_key": "",
+      "model": "your-loaded-model"
+    }
+  },
+  "default_provider": "local-ollama"
+}
