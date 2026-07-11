@@ -55,7 +55,7 @@ cp -r universal-vision-analysis/skills/universal-vision-analysis ~/.claude/skill
 Just send an image with a request — the skill will guide you through a one-time interactive setup:
 
 ```
-"帮我看看这张截图 /path/to/screenshot.png"
+"Take a look at this screenshot /path/to/screenshot.png"
 ```
 
 The setup will ask you:
@@ -69,26 +69,26 @@ Configuration is saved to `config.json` alongside the SKILL.md file.
 ### 3. Usage Examples
 
 ```
-"帮我提取这张截图里的文字 /path/to/screenshot.png"
+"Extract text from this screenshot /path/to/screenshot.png"
 "Review this UI design /path/to/mockup.png"
-"这张图表里的数据是什么？/path/to/chart.png"
-"对比一下 design-v1.png 和 design-v2.png"
-"帮我把这个界面实现成代码 /path/to/ui.png"
-"debug 一下图片分析的连接"
+"What data is in this chart? /path/to/chart.png"
+"Compare design-v1.png and design-v2.png"
+"Recreate this interface in code /path/to/ui.png"
+"Debug the image analysis connection"
 ```
 
 ## Analysis Modes
 
 | Mode | Use case | Trigger examples |
 |---|---|---|
-| **describe** | General image understanding | "看看这是什么图", "describe this image" |
-| **ocr** | Text extraction | "提取文字", "OCR", "read this screenshot" |
-| **ui-review** | UI/UX design review | "UI 设计评审", "review this mockup" |
-| **chart-data** | Chart data extraction | "图表数据", "extract chart data" |
-| **object-detect** | Object/scene recognition | "找找图里有什么", "what's in this image" |
-| **compare** | Side-by-side comparison | "对比两张图", "what changed" |
-| **code-gen** | Screenshot to HTML+CSS | "实现这个界面", "recreate this in code" |
-| **debug** | API connectivity troubleshooting | "debug", "测试连接", "排查问题" |
+| **describe** | General image understanding | "What is this image?", "describe this photo" |
+| **ocr** | Text extraction | "extract text", "OCR", "read this screenshot" |
+| **ui-review** | UI/UX design review | "review this UI", "review this mockup" |
+| **chart-data** | Chart data extraction | "chart data", "extract chart data" |
+| **object-detect** | Object/scene recognition | "what's in this image", "detect objects" |
+| **compare** | Side-by-side comparison | "compare these two images", "what changed" |
+| **code-gen** | Screenshot to HTML+CSS | "recreate this in code", "implement this UI" |
+| **debug** | API connectivity troubleshooting | "debug", "test connection", "troubleshoot" |
 
 ## How It Works
 
@@ -152,7 +152,7 @@ To switch providers, edit `config.json` or ask the agent to re-run setup.
 | "No provider configured" | Run setup or check `config.json` exists with valid `default_provider` |
 | Image not detected | File path must have a supported extension (`.jpg`, `.png`, etc.) |
 | API timeout | Resize image to <10MB, or use debug mode to diagnose |
-| Mode selection wrong | Be explicit: "用 OCR 模式提取这张图" |
+| Mode selection wrong | Be explicit: "Use OCR mode to extract text from this image" |
 | Local model not responding | Check Ollama/LM Studio is running and the model is loaded |
 
 ## Acknowledgments
