@@ -157,7 +157,7 @@ To switch providers, edit `config.json` or ask the agent to re-run setup.
 
 ## Acknowledgments
 
-Inspired by [MiniMax vision-analysis](https://github.com/MiniMax-AI/skills/tree/main/skills/vision-analysis) and [mimo-vision-analysis](https://github.com/Harvey-Will/mimo-vision-analysis).
+Inspired by [MiniMax vision-analysis](https://github.com/MiniMax-AI/skills/tree/main/skills/vision-analysis).
 
 ## License
 

@@ -157,7 +157,7 @@ Step 4  提取文本 → 按模式格式化 → 输出
 
 ## 致谢
 
-灵感来源于 [MiniMax vision-analysis](https://github.com/MiniMax-AI/skills/tree/main/skills/vision-analysis) 和 [mimo-vision-analysis](https://github.com/Harvey-Will/mimo-vision-analysis)。
+灵感来源于 [MiniMax vision-analysis](https://github.com/MiniMax-AI/skills/tree/main/skills/vision-analysis)。
 
 ## 许可证
 
