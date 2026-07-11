@@ -36,14 +36,14 @@ No environment variables are required — all configuration lives in `config.jso
 
 | Mode | Use case | max_tokens | Temperature |
 |---|---|---|---|
-| `describe` | General image understanding (default) | 1024 | 0.7 |
+| `describe` | General image understanding (default) | 2048 | 0.7 |
 | `ocr` | Text extraction from screenshots, documents | 2048 | 0.0 |
 | `ui-review` | UI mockups, wireframes, design files | 2048 | 0.5 |
 | `chart-data` | Charts, graphs, data visualizations | 1536 | 0.0 |
 | `object-detect` | Identify objects, people, activities | 1536 | 0.5 |
 | `compare` | Compare two images side by side | 2048 | 0.5 |
 | `code-gen` | Generate HTML+CSS from UI screenshots | 4096 | 0.3 |
-| `debug` | Troubleshoot API connectivity | 1024 | 0.7 |
+| `debug` | Troubleshoot API connectivity | 2048 | 0.7 |
 
 ## Workflow
 
@@ -415,3 +415,4 @@ json
 - Multi-image: up to 4 images per request
 - To add or switch providers, edit `config.json` directly or ask the agent to re-run setup
 - `temperature: 0` is used for OCR and chart-data to maximize accuracy
+- Reasoning models (e.g. MiMo v2.5, DeepSeek-R1) consume reasoning tokens from the max_tokens budget. If output appears empty, increase max_tokens for that mode
